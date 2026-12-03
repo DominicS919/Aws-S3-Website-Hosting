@@ -1,0 +1,19 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://nextwork.ai/static/nextwork-logo-paper.svg" /><img src="https://nextwork.ai/static/nextwork-logo-leather.svg" alt="NextWork" width="300" /></picture>
+
+# Host a Website on Amazon S3
+
+**Project Link:** [View Project](https://nextwork.ai/projects/70e2d059-31ab-5f67-8c58-f5edbd451140)
+
+**Author:** Dominic
+
+---
+
+I built and deployed a static website using Amazon S3 for hands-on experience with cloud storage, website hosting, access management, and cloud security. My objective was to understand how AWS can be used to host a website without managing a traditional server.
+
+I created an S3 bucket, uploaded a HTML file and Unzipped folder, configured access permissions, and enabled static website hosting. I then accessed my website using the endpoint provided by AWS.
+
+Intitally, my site failed to display properly due to me uploading the compressed file instead of the extracted files. I corrected this issue by extracting the folder to my desktop and uploaded the proper files, which allowed my website to load successfully.
+
+I also created a custom bucket policy using JSON to prevent the deletion of my index.html file. I implemented an explicit Deny statement and tested the policy by attempting to delete the file. AWS denied the request, confirming that my policy worked as intended.
+
+This project helped me gain practical experience with S3 buckets, resource permissions, and cloud security.
