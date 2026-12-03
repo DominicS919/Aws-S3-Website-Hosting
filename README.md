@@ -11,7 +11,7 @@
 
 I built and deployed a static website using Amazon S3 for hands-on experience with cloud storage, website hosting, access management, and cloud security. My objective was to understand how AWS can be used to host a website without managing a traditional server.
 
-![Amazon S3 bucket dashboard showing index.html and a folder in nextwork-website-project-dominicstaton, with the Objects table selected and Upload actions visible](screenshots/s3-Bucket.png)
+![Amazon S3 bucket dashboard showing index.html and a folder in nextwork-website-project-dominicstaton, with the Objects table selected and Upload actions visible](Screenshots/s3-Bucket.png)
 
 ## Implementation
 
@@ -23,11 +23,11 @@ Intitally, my site failed to display properly due to me uploading the compressed
 
 ### Website Fail
 
-![Website Deployment Error](screenshots/Website-Error.png)
+![Website Deployment Error](Screenshots/Website-Error.png)
 
 ### Website Fixed
 
-![Website Deployment Fixed](screenshots/Website-Fixed.png)
+![Website Deployment Fixed](Screenshots/Website-Fixed.png)
 
 ## Custom Policy
 
@@ -35,11 +35,11 @@ I also created a custom bucket policy using JSON to prevent the deletion of my i
 
 ### Bucket Policy Configuration
 
-![Custom Bucket Policy](screenshots/Bucket-Policy.png)
+![Custom Bucket Policy](Screenshots/Bucket-Policy.png)
 
 ### Security Policy Test
 
-![Access Denied](screenshots/Access-Denied.png)
+![Access Denied](Screenshots/Access-Denied.png)
 
 ### Knowledge I Gained
 
