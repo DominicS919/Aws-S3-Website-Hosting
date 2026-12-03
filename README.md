@@ -9,6 +9,7 @@
 ---
 
 I built and deployed a static website using Amazon S3 for hands-on experience with cloud storage, website hosting, access management, and cloud security. My objective was to understand how AWS can be used to host a website without managing a traditional server.
+![Amazon S3 bucket dashboard showing index.html and a folder in nextwork-website-project-dominicstaton, with the Objects table selected and Upload actions visible](screenshots/s3-bucket.png)
 
 I created an S3 bucket, uploaded a HTML file and Unzipped folder, configured access permissions, and enabled static website hosting. I then accessed my website using the endpoint provided by AWS.
 
@@ -17,3 +18,5 @@ Intitally, my site failed to display properly due to me uploading the compressed
 I also created a custom bucket policy using JSON to prevent the deletion of my index.html file. I implemented an explicit Deny statement and tested the policy by attempting to delete the file. AWS denied the request, confirming that my policy worked as intended.
 
 This project helped me gain practical experience with S3 buckets, resource permissions, and cloud security.
+
+
